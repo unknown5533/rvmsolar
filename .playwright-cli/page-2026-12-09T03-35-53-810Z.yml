@@ -1,0 +1,120 @@
+- generic [ref=f2e2]:
+  - banner [ref=f2e3]:
+    - link "RVM Renewable Energy home" [ref=f2e4] [cursor=pointer]:
+      - /url: "#home"
+      - generic [ref=f2e10]:
+        - text: RVM RENEWABLE
+        - generic [ref=f2e11]: ENERGY PRIVATE LIMITED
+    - button "Close navigation" [expanded] [ref=f2e12] [cursor=pointer]
+    - navigation "Main navigation" [ref=f2e16]:
+      - generic [ref=f2e17]:
+        - link "About Us" [expanded] [active] [ref=f2e18] [cursor=pointer]:
+          - /url: "#vision"
+        - generic [ref=f2e195]:
+          - link "Our vision" [ref=f2e196] [cursor=pointer]:
+            - /url: "#vision"
+          - link "Our approach" [ref=f2e197] [cursor=pointer]:
+            - /url: "#vision"
+      - link "Capabilities" [ref=f2e22] [cursor=pointer]:
+        - /url: "#capabilities"
+      - link "Projects" [ref=f2e26] [cursor=pointer]:
+        - /url: "#projects"
+      - link "Leadership" [ref=f2e28] [cursor=pointer]:
+        - /url: "#leadership"
+      - link "Gallery" [ref=f2e30] [cursor=pointer]:
+        - /url: "#gallery"
+      - link "Careers" [ref=f2e32] [cursor=pointer]:
+        - /url: "#careers"
+      - link "Contact" [ref=f2e34] [cursor=pointer]:
+        - /url: "#contact"
+    - generic [ref=f2e35]:
+      - button "Search" [ref=f2e36] [cursor=pointer]
+      - link "Partner with us" [ref=f2e40] [cursor=pointer]:
+        - /url: "#contact"
+  - main [ref=f2e44]:
+    - generic [ref=f2e45]:
+      - generic [aria-hidden] [ref=f2e46]:
+        - emphasis [ref=f2e54]
+        - emphasis [ref=f2e58]
+      - generic [ref=f2e67]:
+        - paragraph [ref=f2e68]: RVM Renewable Energy Private Limited
+        - heading "Powering Maharashtra’s renewable future." [level=1] [ref=f2e70]: PoweringMaharashtra’srenewable future.
+        - paragraph [ref=f2e71]: End-to-end land, project and infrastructure solutions for wind and solar energy projects across Maharashtra.
+        - generic [ref=f2e72]:
+          - link "Explore our projects" [ref=f2e73] [cursor=pointer]:
+            - /url: "#projects"
+          - link "↓ Discover RVM" [ref=f2e77] [cursor=pointer]:
+            - /url: "#vision"
+            - generic [ref=f2e78]: ↓
+            - text: Discover RVM
+      - generic [ref=f2e79]:
+        - img "Three dimensional map of Maharashtra"
+        - generic [ref=f2e82]: Maharashtra
+        - generic "Project locations":
+          - button "Show Ausa projects" [ref=f2e84] [cursor=pointer]:
+            - generic [ref=f2e89]: Ausa
+          - button "Show Parli, Beed projects" [ref=f2e90] [cursor=pointer]:
+            - generic [ref=f2e95]: Parli, Beed
+          - button "Show Chakur projects" [ref=f2e96] [cursor=pointer]:
+            - generic [ref=f2e101]: Chakur
+      - complementary "RVM approach" [ref=f2e102]:
+        - article [ref=f2e103]:
+          - generic [ref=f2e108]:
+            - heading "Vision" [level=2] [ref=f2e109]
+            - paragraph [ref=f2e110]: Trusted partner for renewable energy projects.
+        - article [ref=f2e111]:
+          - generic [ref=f2e117]:
+            - heading "Capabilities" [level=2] [ref=f2e118]
+            - paragraph [ref=f2e119]: Land, wind and solar project support.
+        - article [ref=f2e120]:
+          - generic [ref=f2e126]:
+            - heading "Execution" [level=2] [ref=f2e127]
+            - paragraph [ref=f2e128]: Land acquisition, liaisoning and documentation.
+        - article [ref=f2e129]:
+          - generic [ref=f2e134]:
+            - heading "Impact" [level=2] [ref=f2e135]
+            - paragraph [ref=f2e136]: Building strong foundations for India’s renewable future.
+      - generic [ref=f2e137]:
+        - paragraph [ref=f2e138]: Renewable energy for India’s changing landscape.
+        - link "Scroll to explore" [ref=f2e139] [cursor=pointer]:
+          - /url: "#vision"
+    - generic [ref=f2e142]:
+      - generic [ref=f2e143]: Across India
+      - generic [ref=f2e145]:
+        - paragraph [ref=f2e146]: A connected approach
+        - heading [level=2] [ref=f2e147]:
+          - text: From the landto the
+          - emphasis [ref=f2e148]: energy.
+        - paragraph [ref=f2e149]: RVM Renewable Energy works across the foundations of wind and solar projects, bringing land, infrastructure and development into one connected view.
+        - link "Start a conversation" [ref=f2e150] [cursor=pointer]:
+          - /url: "#contact"
+      - img "Wind turbines and solar panels across a dramatic landscape" [ref=f2e154]:
+        - generic [ref=f2e156]:
+          - emphasis
+        - generic [ref=f2e160]:
+          - generic [ref=f2e161]: Wind energy
+          - generic [ref=f2e162]: Solar energy
+        - generic [ref=f2e163]: Renewable energy landscapes
+    - generic [ref=f2e164]:
+      - generic [ref=f2e165]:
+        - paragraph [ref=f2e166]: Our vision
+        - heading [level=2] [ref=f2e167]:
+          - text: Building the groundfor a
+          - emphasis [ref=f2e168]: cleaner future.
+      - generic [ref=f2e169]:
+        - paragraph [ref=f2e170]: India’s renewable future begins long before power reaches the grid. It starts with land, thoughtful development and the infrastructure to bring projects to life.
+        - link "Work with RVM" [ref=f2e171] [cursor=pointer]:
+          - /url: "#contact"
+      - generic "Land, development and energy" [ref=f2e175]:
+        - generic [ref=f2e176]: Land
+        - generic [ref=f2e178]: Development
+        - generic [ref=f2e180]: Energy
+    - generic [ref=f2e181]:
+      - link "RVM Renewable Energy home" [ref=f2e182] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=f2e188]:
+          - text: RVM RENEWABLE
+          - generic [ref=f2e189]: ENERGY PRIVATE LIMITED
+      - paragraph [ref=f2e190]: RVM Renewable Energy Private Limited
+      - link "Back to top" [ref=f2e191] [cursor=pointer]:
+        - /url: "#home"

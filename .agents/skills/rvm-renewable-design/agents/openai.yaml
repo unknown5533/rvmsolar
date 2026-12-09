@@ -1,0 +1,4 @@
+interface:
+  display_name: "RVM Renewable Design"
+  short_description: "Design immersive, premium RVM Renewable websites"
+  default_prompt: "Use $rvm-renewable-design to design or improve an RVM Renewable website."
