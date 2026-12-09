@@ -1,16 +1,31 @@
+import { lazy, Suspense, useEffect } from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
-import Home from './pages/Home.jsx'
-import About from './pages/About.jsx'
-import Capabilities from './pages/Capabilities.jsx'
-import Projects from './pages/Projects.jsx'
-import ProjectDetail from './pages/ProjectDetail.jsx'
-import Leadership from './pages/Leadership.jsx'
-import Gallery from './pages/Gallery.jsx'
-import Careers from './pages/Careers.jsx'
-import Contact from './pages/Contact.jsx'
+
+const Home = lazy(() => import('./pages/Home.jsx'))
+const About = lazy(() => import('./pages/About.jsx'))
+const Capabilities = lazy(() => import('./pages/Capabilities.jsx'))
+const Projects = lazy(() => import('./pages/Projects.jsx'))
+const ProjectDetail = lazy(() => import('./pages/ProjectDetail.jsx'))
+const Leadership = lazy(() => import('./pages/Leadership.jsx'))
+const Gallery = lazy(() => import('./pages/Gallery.jsx'))
+const Careers = lazy(() => import('./pages/Careers.jsx'))
+const Contact = lazy(() => import('./pages/Contact.jsx'))
+
+function RouteLoader() {
+  return <div className="route-loader" role="status">Loading RVM Renewable Energy…</div>
+}
+
+function RouteFocus() {
+  useEffect(() => {
+    const main = document.getElementById('main-content')
+    if (!main) return
+    window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'auto' })
+  }, [])
+  return null
+}
 
 export default function App() {
-  return <BrowserRouter><Routes>
+  return <BrowserRouter><RouteFocus /><Suspense fallback={<RouteLoader />}><Routes>
     <Route path="/" element={<Home />} />
     <Route path="/about" element={<About />} />
     <Route path="/capabilities" element={<Capabilities />} />
@@ -20,5 +35,5 @@ export default function App() {
     <Route path="/gallery" element={<Gallery />} />
     <Route path="/careers" element={<Careers />} />
     <Route path="/contact" element={<Contact />} />
-  </Routes></BrowserRouter>
+  </Routes></Suspense></BrowserRouter>
 }

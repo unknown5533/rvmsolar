@@ -1,6 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import 'tailwindcss';
 
-:root{font-family:'DM Sans',Arial,sans-serif;color:#f1f5ef;background:#061626;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;font-optical-sizing:auto;font-weight:400;--navy:#061626;--ink:#0c2433;--lime:#b9f34a;--orange:#f28b49;--paper:#f1f5ef}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px}a{color:inherit}button,a{-webkit-tap-highlight-color:transparent}::selection{background:#b9f34a;color:#061626}:focus-visible{outline:2px solid #c7fa63;outline-offset:4px}
+:root{font-family:'DM Sans',Arial,sans-serif;color:#f1f5ef;background:#061626;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;font-optical-sizing:auto;font-weight:400;--navy:#061626;--deep-blue:#08263a;--forest:#164438;--ink:#0c2433;--lime:#c4f35a;--orange:#f28b49;--paper:#f4f3e9;--muted:#a9bab0;--surface:#0a2130;--line:rgba(230,243,227,.13);--content-width:1480px;--gutter:clamp(22px,6.2vw,112px);--ease:cubic-bezier(.2,.75,.25,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;min-width:320px}a{color:inherit}button,a{-webkit-tap-highlight-color:transparent}button,select,input,textarea{font:inherit}img{max-width:100%}::selection{background:#c4f35a;color:#061626}:focus-visible{outline:2px solid #c7fa63;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
