@@ -7,6 +7,7 @@ import EnergyBriefPanel from './EnergyBriefPanel.jsx'
 import { projectLocations } from '../data/projects.js'
 import { AnimatePresence, motion } from 'framer-motion'
 import { geoToMapPosition, mapFit } from '../three/geoProjection.js'
+import { Link } from 'react-router-dom'
 import './hero-refinement.css'
 
 const MaharashtraMap3D = lazy(() => import('../three/MaharashtraMap3D.jsx'))
@@ -54,7 +55,7 @@ function ProjectDetailsPanel({ selected, onClose, panelRef }) {
         </article>
       })}
     </div>
-    <a className="location-link" href="#projects">View project overview <ArrowUpRight size={14}/></a>
+    <Link className="location-link" to="/projects">View project overview <ArrowUpRight size={14}/></Link>
   </motion.aside>
 }
 
@@ -81,7 +82,7 @@ export default function HeroSection() {
   const focusPosition = selected ? geoToMapPosition(...selected.coordinates) : [0, 0]
   const markerTransform = `translate(${-focusPosition[0] * mapFit * 100 / 5.18}cqh, ${focusPosition[1] * mapFit * 100 / 5.18}cqh) scale(${selected ? 1.08 : 1})`
   return <section ref={heroRef} className="hero" id="home"><div className="hero-scene" aria-hidden="true"><div className="scene-sun"/><div className="scene-horizon"/><div className="scene-hills hills-back"/><div className="scene-hills hills-front"/><div className="turbine turbine-one"><i/><b/><em/></div><div className="turbine turbine-two"><i/><b/><em/></div><div className="solar-field"><span/><span/><span/><span/><span/><span/></div><div className="scene-grain"/></div>
-    <div className="hero-copy"><p className="hero-eyebrow"><i/> RVM Renewable Energy Private Limited</p><h1>Powering<br/>Maharashtra’s<br/>renewable future.</h1><p className="hero-description">End-to-end land, project and infrastructure solutions for wind and solar energy projects across Maharashtra.</p><div className="hero-actions"><a className="primary-cta" href="#projects">Explore our projects <ArrowUpRight size={17}/></a><a className="secondary-cta" href="#vision"><span className="play-icon">↓</span> Discover RVM</a></div></div>
+    <div className="hero-copy"><p className="hero-eyebrow"><i/> RVM Renewable Energy Private Limited</p><h1>Powering<br/>Maharashtra’s<br/>renewable future.</h1><p className="hero-description">End-to-end land, project and infrastructure solutions for wind and solar energy projects across Maharashtra.</p><div className="hero-actions"><Link className="primary-cta" to="/projects">Explore our projects <ArrowUpRight size={17}/></Link><Link className="secondary-cta" to="/about"><span className="play-icon">↓</span> Discover RVM</Link></div></div>
     <div className="map-stage"><Suspense fallback={<Preloader/>}><MaharashtraMap3D selectedLocation={selected}/></Suspense><div className="map-label"><span>Maharashtra</span></div><div className="project-markers" style={{transform:markerTransform}} aria-label="Project locations">{projectLocations.map((location) => <button type="button" key={location.id} style={markerPosition(location.coordinates)} className={`project-marker marker-${location.id}${selectedId === location.id ? ' is-selected' : ''}`} aria-label={`Show ${location.name} projects`} aria-pressed={selectedId === location.id} onClick={() => setSelectedId(selectedId === location.id ? null : location.id)}><span className="marker-core"><MapPin size={16}/></span><span className="marker-label">{location.name}</span></button>)}</div></div>
     <AnimatePresence mode="wait">{selected && <ProjectDetailsPanel selected={selected} onClose={() => setSelectedId(null)} panelRef={panelRef}/>}</AnimatePresence>
     <EnergyBriefPanel/><HeroStatistics/>

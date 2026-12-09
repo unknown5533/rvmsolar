@@ -32,7 +32,7 @@
 }
 
 @media (max-width: 900px) {
-  .site-header { --mobile-header-height: 70px; padding-inline: 5%; }
+  .site-header { --mobile-header-height: 70px; margin-bottom: calc(-1 * var(--mobile-header-height)); padding-inline: 5%; }
   .main-nav {
     top: var(--mobile-header-height);
     display: grid;
@@ -67,7 +67,7 @@
 }
 
 @media (max-width: 600px) {
-  .site-header { --mobile-header-height: 64px; padding-inline: 15px; }
+  .site-header { --mobile-header-height: 64px; margin-bottom: calc(-1 * var(--mobile-header-height)); padding-inline: 15px; }
   .brand-wordmark { font-size: 15px; }
   .nav-tools { gap: 6px; margin-right: 8px; }
   .search-button { display: grid; width: 31px; height: 31px; }
