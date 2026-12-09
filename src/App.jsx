@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react'
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { HashRouter, Route, Routes } from 'react-router-dom'
 
 const Home = lazy(() => import('./pages/Home.jsx'))
 const About = lazy(() => import('./pages/About.jsx'))
@@ -25,7 +25,7 @@ function RouteFocus() {
 }
 
 export default function App() {
-  return <BrowserRouter><RouteFocus /><Suspense fallback={<RouteLoader />}><Routes>
+  return <HashRouter><RouteFocus /><Suspense fallback={<RouteLoader />}><Routes>
     <Route path="/" element={<Home />} />
     <Route path="/about" element={<About />} />
     <Route path="/capabilities" element={<Capabilities />} />
@@ -35,5 +35,5 @@ export default function App() {
     <Route path="/gallery" element={<Gallery />} />
     <Route path="/careers" element={<Careers />} />
     <Route path="/contact" element={<Contact />} />
-  </Routes></Suspense></BrowserRouter>
+  </Routes></Suspense></HashRouter>
 }

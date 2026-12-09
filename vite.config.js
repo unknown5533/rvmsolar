@@ -60,7 +60,7 @@ export default defineConfig(({ mode }) => {
 
   return {
     // GitHub Pages repository deployment path
-    base: '/renewable-energy-website/',
+   base: '/rvmsolar/',
 
     optimizeDeps: { include: ['three'] },
 
