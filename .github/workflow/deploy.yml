@@ -1,5 +1,5 @@
 
-name: Deploy Renewable Energy Website to GitHub Pages
+name: Deploy RVM Renewable Energy Website
 
 on:
   push:
@@ -30,16 +30,16 @@ jobs:
           node-version: 22
           cache: npm
 
-      - name: Setup GitHub Pages
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Install dependencies
         run: npm ci
 
-      - name: Build React application
+      - name: Build website
         run: npm run build
 
-      - name: Upload production build
+      - name: Upload build files
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
@@ -53,6 +53,6 @@ jobs:
     needs: build
 
     steps:
-      - name: Deploy to GitHub Pages
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
