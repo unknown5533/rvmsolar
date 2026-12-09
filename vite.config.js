@@ -15,10 +15,16 @@ function staticSeoFiles(siteUrl) {
       origin = ''
     }
   }
-  const paths = [...sitePages.map(({ path }) => path), ...projectLocations.map(({ id }) => `/projects/${id}`)]
+
+  const paths = [
+    ...sitePages.map(({ path }) => path),
+    ...projectLocations.map(({ id }) => `/projects/${id}`)
+  ]
+
   const sitemap = origin
     ? `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((path) => `  <url><loc>${origin}${path}</loc></url>`).join('\n')}\n</urlset>\n`
     : ''
+
   const robots = `User-agent: *\nAllow: /${origin ? `\nSitemap: ${origin}/sitemap.xml` : ''}\n`
 
   return {
@@ -51,8 +57,13 @@ function staticSeoFiles(siteUrl) {
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', 'VITE_')
+
   return {
+    // GitHub Pages repository deployment path
+    base: '/renewable-energy-website/',
+
     optimizeDeps: { include: ['three'] },
+
     build: {
       rolldownOptions: {
         output: {
@@ -65,6 +76,11 @@ export default defineConfig(({ mode }) => {
         },
       },
     },
-    plugins: [react(), tailwindcss(), staticSeoFiles(env.VITE_SITE_URL)],
+
+    plugins: [
+      react(),
+      tailwindcss(),
+      staticSeoFiles(env.VITE_SITE_URL)
+    ],
   }
 })
