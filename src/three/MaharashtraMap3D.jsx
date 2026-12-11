@@ -131,7 +131,7 @@ export default function MaharashtraMap3D({ selectedLocation }) {
   const [failed, setFailed] = useState(false)
   useEffect(() => {
     let active = true
-    fetch('/data/maharashtra.geojson')
+    fetch(`${import.meta.env.BASE_URL}data/maharashtra.geojson`)
       .then((response) => { if (!response.ok) throw new Error('Boundary request failed'); return response.json() })
       .then((data) => { if (active) setBoundary(data) })
       .catch(() => { if (active) setFailed(true) })
